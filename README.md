@@ -48,10 +48,13 @@
 
 ### ✨ Portfólio
 
-<a href="https://caique-naimi.vercel.app">
-  <img src="images/portfolio-profissional.png" alt="Portfólio do Caique Naimi" width="100%">
-</a>
+<p align="center">
+  <a href="https://caique-naimi.vercel.app">
+    <img src="images/portfolio-profissional.png" alt="Portfólio do Caique Naimi" width="180"><br>
+    <b>caique-naimi.vercel.app</b>
+  </a>
+</p>
 
 ### 📫 Vamos conversar?
 
-Precisa automatizar um processo ou tirar um projeto do papel? Me chama no [e-mail](mailto:caiquevasconcelos653@gmail.com) ou no [Instagram](https://www.instagram.com/caiquenaimi/).
+Precisa automatizar um processo ou tirar um projeto do papel? Me manda um [e-mail](mailto:caiquevasconcelos653@gmail.com).
