@@ -16,7 +16,7 @@
 ### 🚀 Sobre mim
 
 - ⚙️ Trabalho como **consultor de automações**, ajudando empresas a ganhar tempo e reduzir trabalho repetitivo
-- 💻 Desenvolvo aplicações **web e mobile** com JavaScript, React, React Native e Node.js
+- 💻 Desenvolvo aplicações **web e mobile** com JavaScript, React, React Native, Flutter e Node.js
 - 🐍 Uso **Python** no dia a dia para scripts, integrações e automações
 
 
